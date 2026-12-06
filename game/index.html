@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Blend Lab — fuse two words into one</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="app">
+  <header id="topbar">
+    <div class="brand">⚗️ BLEND LAB</div>
+    <div class="stat">SCORE <b id="score">0</b></div>
+    <div class="stat">ROUND <b id="round">– / 10</b></div>
+    <div class="stat">STREAK <b id="streak">🔥 0</b></div>
+    <div class="timer-wrap"><div id="timerbar"></div><span id="timertext">25s</span></div>
+  </header>
+
+  <main id="bench">
+    <section id="reaction">
+      <div id="flasks"></div>
+      <div id="arrow">→</div>
+      <div id="beaker">
+        <div id="slots"></div>
+        <div id="beaker-label">YOUR BLEND</div>
+      </div>
+    </section>
+
+    <section id="clue-box">
+      <div class="clue-tag">CLUE</div>
+      <div id="clue">—</div>
+    </section>
+
+    <section id="feedback">
+      <div class="feedback-title">GUESS FEEDBACK — green: right letter, right spot · amber: in the word, wrong spot · grey: not in the word</div>
+      <div id="guesses"></div>
+    </section>
+
+    <section id="keyboard"></section>
+
+    <section id="actions">
+      <button id="hint-btn" class="btn">💡 HINT −25 pts <span class="key-hint">(H)</span></button>
+      <button id="skip-btn" class="btn">⏭ SKIP <span class="key-hint">(N)</span></button>
+      <button id="submit-btn" class="btn primary">⚗️ FUSE IT <span class="key-hint">(Enter)</span></button>
+    </section>
+  </main>
+
+  <aside id="notebook">
+    <div class="notebook-title">📓 LAB NOTEBOOK</div>
+    <div id="notebook-list"><div class="notebook-empty">No blends yet.<br>Solve a word and it lands here.</div></div>
+    <div class="notebook-foot">10 rounds · 25s each · 3 tries a round</div>
+  </aside>
+
+  <div id="overlay" class="hidden">
+    <div id="overlay-card"></div>
+  </div>
+</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
